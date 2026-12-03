@@ -51,3 +51,7 @@
 
 "Preprint":
   color: "#6c757d"
+
+"NeurIPS":
+  url: https://neurips.cc/
+  color: "#9a7d0a"
