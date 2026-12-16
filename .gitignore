@@ -9,6 +9,7 @@ _site
 .tweet-cache
 .venv
 assets/libs/
+assets/pdf/cv.pdf
 assets/rendercv/rendercv_output/*.typ
 al-folio-upgrade-report.md
 node_modules/

@@ -2,6 +2,7 @@ cv:
   name: SooHwan Eom
   label: PhD Student, Electrical Engineering, KAIST
   email: sean1105@kaist.ac.kr
+  permanent_email: eomsoohwan1105@gmail.com # shown in the CV PDF header only
   location: Daejeon, Korea
   image: ""
   summary: >
@@ -67,6 +68,11 @@ cv:
         date: 2022 – 2024
       - title: National Government Scholarship (full payment for Ph.D. program)
         date: 2024 – Present
+
+    Presentations:
+      - name: Dysarthric Speech Reconstruction with Source-Relative Output Selection
+        date: Dec 2026
+        summary: "Oral presentation · NeurIPS 2026 Speech Accessibility Project Challenge 2 (SAPC2) competition workshop"
 
     Academic Services:
       - name: Conference Reviewing
