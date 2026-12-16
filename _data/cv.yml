@@ -68,6 +68,10 @@ cv:
       - title: National Government Scholarship (full payment for Ph.D. program)
         date: 2024 – Present
 
+    Presentations:
+      - name: Dysarthric Speech Reconstruction with Source-Relative Output Selection
+        summary: "Oral presentation · NeurIPS 2026 Speech Accessibility Project Challenge 2 (SAPC2) competition workshop · Dec 2026"
+
     Academic Services:
       - name: Conference Reviewing
         highlights:
