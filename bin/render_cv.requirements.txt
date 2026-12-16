@@ -1,0 +1,5 @@
+# Python packages for bin/render_cv.py. Pinned: Typst syntax and the bundled fonts change between releases.
+typst==0.15.2
+rendercv-fonts==0.5.1
+bibtexparser==2.1.0
+pyyaml>=6,<7
